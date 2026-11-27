@@ -1,0 +1,13 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+.env
+
+# Закрытый ключ выданного CA и промежуточные запросы не публикуем.
+certs/course-issuing-ca.p12
+certs/*.p12
+certs/*.csr
